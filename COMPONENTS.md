@@ -1,0 +1,2 @@
+# Vendor mobile app
+Use the main Expo entry under app/. Vendors manage their own profiles, listings, images, and service requests. The local pilot models define ownership and approval states. Reuse existing gallery upload and inbox controls. Don't allow vendor actions to approve or publish another account's content. When presenting an image, preserve meaningful alt text and the original portfolio aspect ratio. Use shared design rules in ../DESIGN_SYSTEM.md. Keep mobile vendor UI unchanged unless explicitly requested or a reproducible blocker requires a fix.

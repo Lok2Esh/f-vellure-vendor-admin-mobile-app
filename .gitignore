@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+dist/
+.env.local
+expo-env.d.ts
+
+vendor-expo.log
+vendor-expo.err
+
+vendor-expo.visual.out
+vendor-expo.visual.err
